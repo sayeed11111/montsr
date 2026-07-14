@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Monster</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h2 class="logo">MONSTER</h2>
+      <ul class="navbar">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </header>
+
+    <section class="hero">
+      <div class="textBox">
+        <h1>UNLEASH<br>THE BEAST</h1>
+        <p>Feel the power with Monster Energy. Choose your favorite flavor and experience unstoppable energy.</p>
+        <button>Explore</button>
+      </div>
+
+      <div class="imgBox">
+        <img src="image copy 4.png" id="monster" class="monster">
+      </div>
+
+      <ul class="social">
+        <li><i class="bx bxl-facebook"></i></li>
+        <li><i class="bx bxl-instagram"></i></li>
+        <li><i class="bx bxl-twitter"></i></li>
+      </ul>
+    </section>
+    <ul class="thumb">
+      <li><img src="image copy 4.png" onclick="changeMonster('image copy 4.png','#000000','#00ff66')"></li>
+      <li><img src="image.png" onclick="changeMonster('image.png','#eeeeee','#888888')"></li>
+      <li><img src="image copy 3.png" onclick="changeMonster('image copy 3.png','#ff7a00','#ffb347')"></li>
+      <li><img src="image copy.png" onclick="changeMonster('image copy.png','#ff2d7a','#ff8fb8')" class="pink"></li>
+    </ul>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
